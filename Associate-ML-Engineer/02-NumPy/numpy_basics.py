@@ -110,3 +110,4 @@ newarr = boly.astype(bool)
 print(newarr)
 
 print(newarr.dtype)
+
